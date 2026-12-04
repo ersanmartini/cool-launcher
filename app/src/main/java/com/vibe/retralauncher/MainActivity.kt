@@ -124,7 +124,6 @@ class MainActivity : Activity() {
         val labelView = PixelTextView(this).apply {
             setScale(1)
             setText(label)
-            gravity = Gravity.CENTER
         }
         val iconView = ImageView(this).apply {
             setImageDrawable(icon)
@@ -155,7 +154,6 @@ class MainActivity : Activity() {
         val labelView = PixelTextView(this).apply {
             setScale(scale)
             setText(label)
-            gravity = Gravity.CENTER
         }
         val tile = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
