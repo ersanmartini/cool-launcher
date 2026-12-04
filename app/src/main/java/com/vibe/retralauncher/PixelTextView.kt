@@ -29,10 +29,14 @@ class PixelTextView @JvmOverloads constructor(
 
     var pixelColor: Int
         get() = paint.color
-        set(value) {
+        private set(value) {
             paint.color = value
             invalidate()
         }
+
+    fun setPixelColor(value: Int) {
+        pixelColor = value
+    }
 
     init {
         isClickable = false
